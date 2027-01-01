@@ -12,6 +12,7 @@ Planning stage. No implemented features claimed yet.
 - [Implementation phases](PHASES.md)
 - [Technical design](DESIGN.md)
 - [Project memory](MEMORY.md)
+- [Capacity Estimation](CAPACITY.md)
 
 ## Approach
 Learn, design, implement, test, measure and document one concept at a time.
